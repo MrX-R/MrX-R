@@ -34,6 +34,6 @@ A web platform to manage paintball events and coordinate players.
 
 ## Contact
 
-- LinkedIn: www.linkedin.com/in/raed-hamrouni-3696a7331
-- Email: raedhamrouni35@gmail.com
+- LinkedIn: [Raed Hamrouni](https://www.linkedin.com/in/raed-hamrouni-3696a7331/)
+- Email: [Raed Hamrouni](raedhamrouni35@gmail.com)
 
